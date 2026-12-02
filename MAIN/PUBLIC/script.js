@@ -2,7 +2,7 @@
 
 // Fictional market simulator. Every turn represents one month.
 const START_YEAR = 2000;
-const TOTAL_MONTHS = 300;
+const TOTAL_MONTHS = 30;
 const STARTING_CASH = 10000;
 const money = n => new Intl.NumberFormat("en-US", {style:"currency",currency:"USD",maximumFractionDigits:2}).format(n);
 const clampMoney = n => Math.max(0, Math.round((n + Number.EPSILON) * 100) / 100);
