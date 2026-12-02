@@ -49,7 +49,12 @@ const companyData = Object.fromEntries(companies.map(([ticker,name,sector,volati
 // Historical bankruptcy in original prototype: keep this fictional company unavailable.
 companyData.GHOSTBUSTERS.currentPrice=0;
 companyData.GHOSTBUSTERS.prices["2000-01"]=0;
+function gameOver() {
+    const video = document.getElementById("1201.mp4");
 
+    video.style.display = "block";
+    video.play();
+}//CREDITS RIGHT HERE BTW rannvi
 const investingQuotes = [
   {quote:"The stock market is a device for transferring money from the impatient to the patient.",by:"Commonly attributed to Warren Buffett"},
   {quote:"Know what you own, and know why you own it.",by:"Peter Lynch"},
@@ -87,7 +92,8 @@ function updateUI(){
  document.querySelectorAll(".trade-control").forEach(el=>el.disabled=game.ended||game.pendingChoice);
  if(!$("stocksPanel").classList.contains("hidden"))renderStocksList();
 }
-function finishGame(message){game.ended=true;game.pendingChoice=false;$("choicePanel").classList.add("hidden");notice(message);logEvent(message);updateUI();}
+
+function finishGame(message){game.ended=true;game.pendingChoice=false;$("choicePanel").classList.add("hidden");notice(message);logEvent(message);updateUI();gameOver();}
 function checkBankruptcy(){if(netWorth()<=.005){game.cash=0;finishGame("GAME OVER — You have no remaining cash or investments.");return true;}return false;}
 function validAmount(raw){const value=Number(raw);return Number.isFinite(value)&&value>0?Math.round(value*100)/100:0;}
 function invest(key,amt){
