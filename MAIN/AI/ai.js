@@ -1,20 +1,20 @@
-import express from "express";
-import path from "path";
-import { fileURLToPath } from "url";
+import OpenAI from "openai";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-
-const app = express();
-
-app.use(express.static(__dirname));
-
-app.get("/", (req, res) => {
-    res.sendFile(path.join(__dirname, "index.html"));
+const client = new OpenAI({
+    apiKey: process.env.OPENAI_API_KEY,
+    baseURL: "https://api.groq.com/openai/v1"
 });
 
-const PORT = process.env.PORT || 3000;
+export async function askAI(prompt) {
+    try {
+        const response = await client.responses.create({
+            model: "openai/gpt-oss-20b",
+            input: prompt
+        });
 
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});g
+        return response.output_text || "No response.";
+    } catch (error) {
+        console.error(error);
+        return "AI request failed.";
+    }
+}

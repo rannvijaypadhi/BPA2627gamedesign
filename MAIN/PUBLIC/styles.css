@@ -283,8 +283,10 @@ h3 {
     background: #243148;
     border-radius: 10px;
     font-size: .84rem
-}
-
+} /*organize it later alex im too bored and W3 is peak*/
+        .navbar {
+            background-image: url('../ASSETS/PICTURES/back.png');
+        }
 .event-log {
     min-height: 330px;
     max-height: 530px;

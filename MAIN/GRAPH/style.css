@@ -17,7 +17,10 @@ font-family: Inter, Apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helve
         .stock-btn:focus {
             box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.5);
         }
-        
+        .navbar {
+            background-color: #0d6efd;
+            background-image: url('../ASSETS/PICTURES/back.png');
+        }
 
         .card {
             border: none;

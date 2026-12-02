@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Chat</title>
+  <ul>
+    <li><a href="../home.html">BACK</a></li>
+
+  
+  </ul>
 
 <style>
 *{
@@ -106,7 +111,7 @@ async function askAI(){
     try{
 
         const res = await fetch(
-            "http://localhost:3000/chat",
+            "/chat",
             {
                 method:"POST",
                 headers:{
