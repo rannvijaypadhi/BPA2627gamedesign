@@ -11,6 +11,27 @@
     --blue: #689eff
 }
 /*im gonna add the css for the nav bar here*/
+/*DUDE R U SLOW*/
+/*what??*/
+/*THE BACK BUTTON ISNT WORKING*/
+/*I SEEE*/
+.credits {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.back {
+    background-color: #0d6efd;
+    background-image: url('../ASSETS/PICTURES/back.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 10px 20px;
+}
 nav {
     background-color: var(--border);
     padding: 10px;
