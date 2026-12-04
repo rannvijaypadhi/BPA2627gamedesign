@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Chat</title>
-  <ul>
-    <li><a href="../home.html">BACK</a></li>
+ 
+    <li><a href="../home.html" class="back"></a></li>
 
-  
-  </ul>
+
+
 
 <style>
 *{
@@ -16,7 +16,18 @@
     padding:0;
     box-sizing:border-box;
 }
-
+.back {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 30px;
+    height: 30px;
+    background-image: url('../ASSETS/PICTURES/back.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border:none;
+    cursor:pointer;
+}
 body{
     background:#121212;
     color:white;

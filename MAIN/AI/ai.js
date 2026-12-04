@@ -1,8 +1,13 @@
 import OpenAI from "openai";
+import { load } from "yamljs";
+//yaml stuff
+
+
 
 const client = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY,
     baseURL: "https://api.groq.com/openai/v1"
+    
 });
 
 export async function askAI(prompt) {
@@ -18,3 +23,4 @@ export async function askAI(prompt) {
         return "AI request failed.";
     }
 }
+//kinda 
